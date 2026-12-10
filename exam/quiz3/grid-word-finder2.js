@@ -1,5 +1,6 @@
 function gridWordFinder2(grid, word) {
   const results = [];
+  if (!word)return results;
   const rows = grid.length;
   const cols = rows ? grid[0].length : 0;
 
