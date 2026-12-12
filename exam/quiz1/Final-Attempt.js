@@ -18,7 +18,6 @@ const unreliableAsyncFunction = async (param) => {
 };
 
 const finalAttempt = FinalAttempt(unreliableAsyncFunction, 3);
-
 finalAttempt("test")
   .then((result) => console.log(result))
   .catch((err) => console.error(err));
