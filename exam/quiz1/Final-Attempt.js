@@ -6,7 +6,6 @@ function FinalAttempt(callback, count) {
       } catch (error) {
       }
     }
-
     return "Final Attempt Fail";
   };
 }
